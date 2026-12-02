@@ -33,3 +33,9 @@ old
 proseminar/03/david/deepseek-2/tools
 **/MUST_Output-files/
 **/must_temp/
+**/logs
+**/bin/
+**/raw/
+**/dev_raw/
+
+proseminar/07/david/results/raw

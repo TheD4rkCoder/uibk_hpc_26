@@ -1,0 +1,3 @@
+BENCH variant=bh split=tree dist=corner vel=zero theta=1 n=5000 steps=100 ranks=96 total=0.196421 build=0.033487 force=0.034516 comm=0.126078 force_max=0.088015 force_avg=0.024482 force_min=0.000003 inter_total=-1 inter_max=-1 inter_pp=-1.000
+BENCH variant=bh split=tree dist=corner vel=zero theta=1 n=5000 steps=100 ranks=96 total=0.204645 build=0.033339 force=0.034728 comm=0.133146 force_max=0.091982 force_avg=0.024772 force_min=0.000003 inter_total=-1 inter_max=-1 inter_pp=-1.000
+BENCH variant=bh split=tree dist=corner vel=zero theta=1 n=5000 steps=100 ranks=96 total=0.196716 build=0.033107 force=0.034472 comm=0.126748 force_max=0.091305 force_avg=0.024480 force_min=0.000003 inter_total=-1 inter_max=-1 inter_pp=-1.000
